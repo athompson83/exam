@@ -1,0 +1,95 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "exam",
+    "languages": [
+      "Markdown",
+      "Unknown"
+    ],
+    "frameworks": [],
+    "description": "Inactive repository placeholder with no exam product implementation.",
+    "analyzedAt": "2026-09-23T19:49:53.017Z",
+    "gitCommitHash": "00759f3632fc511719f1ff13f67d36a3f186094e"
+  },
+  "nodes": [
+    {
+      "id": "file:ExamIntelligence",
+      "type": "file",
+      "name": "ExamIntelligence",
+      "filePath": "ExamIntelligence",
+      "summary": "Zero-byte tracked file with no language, symbols, imports, or source content.",
+      "tags": [
+        "file",
+        "code",
+        "unknown",
+        "parser-skipped-empty"
+      ]
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "States that this repository is an inactive placeholder with no exam product implementation, specification, license, or deployment configuration, and lists prerequisites for future work.",
+      "tags": [
+        "document",
+        "docs",
+        "markdown"
+      ]
+    }
+  ],
+  "edges": [],
+  "layers": [
+    {
+      "id": "layer:placeholder-records",
+      "name": "Placeholder Records",
+      "description": "The README describes repository status and future entry conditions; a zero-byte marker contains no implementation.",
+      "nodeIds": [
+        "file:ExamIntelligence",
+        "document:README.md"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Repository Status",
+      "description": "The README explicitly labels this repository inactive and says it is not an exam product source of truth. Start here before interpreting the repository name or adding files.",
+      "nodeIds": [
+        "document:README.md"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Current Capability",
+      "description": "The README states that there is no application implementation, product specification, license, or deployment configuration. The empty tracked ExamIntelligence file adds no source behavior.",
+      "nodeIds": [
+        "document:README.md"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Identity Decision",
+      "description": "The README calls out ambiguity with active assessment products and lists repository rename, scoped experiment, or archive/removal as owner decisions before development.",
+      "nodeIds": [
+        "document:README.md"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Entry Requirements",
+      "description": "Any future work should first define product ownership, user, scope, privacy requirements, technical plan, verification, and lifecycle roadmap. The repository has no such implementation to map today.",
+      "nodeIds": [
+        "document:README.md"
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Avoid Duplicate Authority",
+      "description": "The README cautions against copying current product code or creating a competing source of truth. Follow the owning product repository once identity and scope are settled.",
+      "nodeIds": [
+        "document:README.md"
+      ]
+    }
+  ]
+}

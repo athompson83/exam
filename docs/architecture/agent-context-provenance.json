@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "exam",
+  "sourceBranch": "main",
+  "sourceCommitSha": "00759f3632fc511719f1ff13f67d36a3f186094e",
+  "tool": "Understand-Anything",
+  "toolRevision": "6df3065f1d8ddc2ce3615314d1d493f36d6b1c80",
+  "inventory": {
+    "fileCount": 2,
+    "filteredByIgnore": 0,
+    "categoryCounts": {
+      "code": 1,
+      "docs": 1
+    },
+    "languageCounts": {
+      "unknown": 1,
+      "markdown": 1
+    },
+    "frameworks": []
+  },
+  "parser": {
+    "filesParsed": 1,
+    "filesSkipped": [
+      "ExamIntelligence"
+    ],
+    "unreadable": [],
+    "callGraphOutcomes": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 1
+    },
+    "limitations": [
+      "ExamIntelligence is a zero-byte file and the structural parser correctly emitted no node for it; the file-level inventory node is retained.",
+      "The graph represents placeholder documentation only, not a product architecture."
+    ]
+  },
+  "graph": {
+    "nodeCount": 2,
+    "edgeCount": 0,
+    "layerCount": 1,
+    "tourStepCount": 5
+  },
+  "validation": {
+    "allInventoryPathsRepresented": true,
+    "allNodePathsInInventory": true,
+    "allEdgeEndpointsExist": true,
+    "everyNodeAssignedExactlyOnce": true,
+    "tourValid": true
+  }
+}

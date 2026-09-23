@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "00759f3632fc511719f1ff13f67d36a3f186094e",
+  "generatedAt": "2026-09-23T19:49:53.281Z",
+  "files": {
+    "ExamIntelligence": {
+      "filePath": "ExamIntelligence",
+      "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 1,
+      "hasStructuralAnalysis": false
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "f09d90214f91e2ef5b9789c0c84cdced636c8f43bb6497520af91eda6969d984",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 28,
+      "hasStructuralAnalysis": false
+    }
+  }
+}
