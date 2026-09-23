@@ -1,9 +1,13 @@
-# Agent Context: exam
+# Architecture context status
 
-**Source baseline:** `main` at `00759f3632fc511719f1ff13f67d36a3f186094e`.
+Source revision: 00759f3632fc511719f1ff13f67d36a3f186094e
 
-This repository is an inactive placeholder. Its README states that it contains no exam application code, product specification, license, or deployment configuration. The tracked `ExamIntelligence` file is zero bytes. The name is ambiguous beside active assessment products, so the README requires an identity decision before development.
+The governed source snapshot contains a README and a zero-byte ExamIntelligence placeholder, with no implementation code. This repository is source-less at the analyzed revision, so no architecture graph or Mermaid diagram is generated. This page is a coverage/status notice, not an architecture map.
 
-Future work should begin with a product brief, ownership boundary, user and MVP scope, privacy requirements, technical plan, verification commands, and lifecycle roadmap. The README explicitly warns against copying current product code or creating a second source of truth.
+## Available material
 
-There is no application architecture to infer. The [graph](../../.ua/knowledge-graph.json) contains only the two tracked files; the diagram shows README-described future decision paths, not implemented behavior. [Provenance](agent-context-provenance.json) records the parser skip for the empty file.
+- README.md, ExamIntelligence (zero-byte placeholder)
+- No application verification or runtime behavior can be inferred from this snapshot.
+- If implementation source is added, analyze that governed revision with the pinned Understand Anything workflow before describing components or dependencies.
+
+See [provenance](./agent-context-provenance.json) for the source revision, tool revision, coverage, and omission reason.

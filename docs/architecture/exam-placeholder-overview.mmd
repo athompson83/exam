@@ -1,9 +1,0 @@
-flowchart TD
-  README[README: inactive placeholder] --> Decide{Choose repository identity}
-  Decide --> Rename[Rename around defined product and user]
-  Decide --> Experiment[Define scoped experiment and acceptance]
-  Decide --> Archive[Archive or remove if obsolete]
-  Rename --> Brief[Create ownership, scope, privacy, and technical brief]
-  Experiment --> Brief
-  Brief --> Implement[Future implementation after authority is clear]
-  Archive -. no implementation .- README

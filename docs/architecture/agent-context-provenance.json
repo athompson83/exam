@@ -1,50 +1,26 @@
 {
-  "schemaVersion": "1.0.0",
-  "project": "exam",
-  "sourceBranch": "main",
-  "sourceCommitSha": "00759f3632fc511719f1ff13f67d36a3f186094e",
-  "tool": "Understand-Anything",
-  "toolRevision": "6df3065f1d8ddc2ce3615314d1d493f36d6b1c80",
-  "inventory": {
-    "fileCount": 2,
-    "filteredByIgnore": 0,
-    "categoryCounts": {
-      "code": 1,
-      "docs": 1
-    },
-    "languageCounts": {
-      "unknown": 1,
-      "markdown": 1
-    },
-    "frameworks": []
-  },
-  "parser": {
-    "filesParsed": 1,
-    "filesSkipped": [
-      "ExamIntelligence"
+  "sourceCommit": "00759f3632fc511719f1ff13f67d36a3f186094e",
+  "understandAnythingRevision": "6df3065f1d8ddc2ce3615314d1d493f36d6b1c80",
+  "scope": {
+    "sourceFiles": [
+      "README.md",
+      "ExamIntelligence (zero-byte placeholder)"
     ],
-    "unreadable": [],
-    "callGraphOutcomes": {
-      "succeeded": 0,
-      "failed": 0,
-      "skipped": 1
-    },
-    "limitations": [
-      "ExamIntelligence is a zero-byte file and the structural parser correctly emitted no node for it; the file-level inventory node is retained.",
-      "The graph represents placeholder documentation only, not a product architecture."
+    "implementationFiles": 0,
+    "excluded": [
+      "generated source-less architecture graph and fingerprint baseline"
     ]
   },
-  "graph": {
-    "nodeCount": 2,
-    "edgeCount": 0,
-    "layerCount": 1,
-    "tourStepCount": 5
-  },
-  "validation": {
-    "allInventoryPathsRepresented": true,
-    "allNodePathsInInventory": true,
-    "allEdgeEndpointsExist": true,
-    "everyNodeAssignedExactlyOnce": true,
-    "tourValid": true
-  }
+  "generatedArtifacts": [
+    "docs/architecture/agent-context.md",
+    "docs/architecture/agent-context-provenance.json"
+  ],
+  "graphGenerated": false,
+  "graphValidation": "NOT_APPLICABLE_SOURCELESS",
+  "coverageStatus": "SOURCE_NOT_PRESENT",
+  "reason": "The governed source snapshot contains a README and a zero-byte ExamIntelligence placeholder, with no implementation code.",
+  "knownGaps": [
+    "No implementation source is available to map.",
+    "No runtime or deployment behavior is inferred."
+  ]
 }
