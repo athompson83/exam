@@ -1,0 +1,391 @@
+{
+  "capturedAt": "2026-10-09T16:49:33.284Z",
+  "source": "https://safeleetraining.com/page_directory",
+  "gaps": [
+    "Compliance Settings Logs: browser renderer stalled during capture.",
+    "Organization sub-sections: renderer timed out.",
+    "PDF Filler: did not open a distinct page.",
+    "Record-specific details and nested dialogs are not exhaustively captured.",
+    "Remaining instructor, Training Center, coordinator, Protocol, and Quality subsections need a follow-up capture after browser recovery."
+  ],
+  "captures": [
+    {
+      "name": "Directory",
+      "url": "https://safeleetraining.com/page_directory",
+      "file": "00-directory.jpg",
+      "width": 4771,
+      "height": 1885,
+      "sha256": "2cb6db1bf2302fbeebf63fa7640aa7d3df8b1fd75338eea99af072efe92ebea6"
+    },
+    {
+      "name": "Event Manager Dashboard",
+      "url": "https://safeleetraining.com/assemble_dashboard",
+      "file": "01-event-manager-dashboard.jpg",
+      "width": 4771,
+      "height": 1885,
+      "sha256": "0770de0c39f529aaa4c3de790c3495091ebfc348271e36850f62d9e4f696a2bc"
+    },
+    {
+      "name": "Assessment Center",
+      "url": "https://safeleetraining.com/assessment_center",
+      "file": "02-assessment-center.jpg",
+      "width": 4748,
+      "height": 1908,
+      "sha256": "da642f120a82fa09c78c58e08023674e05a29706567bcf0b5e4e66888c147dd4"
+    },
+    {
+      "name": "Training Portal",
+      "url": "https://safeleetraining.com/training_portal/1738947335091x541048784755260740",
+      "file": "03-training-portal.jpg",
+      "width": 4771,
+      "height": 1885,
+      "sha256": "aec30e308c61235ea8d6db90b1c917ddd613ce024bddc9a443c7e2342cc35477"
+    },
+    {
+      "name": "Training Portal \u00e2\u20ac\u201d Catalog",
+      "url": "https://safeleetraining.com/training_portal/1738947335091x541048784755260740",
+      "file": "training-catalog.jpg",
+      "width": 4748,
+      "height": 6819,
+      "sha256": "245d5984697f59558dbafaae5c5f46d22bfbec0d6d201a762de2c85aadc91166"
+    },
+    {
+      "name": "Training Portal \u00e2\u20ac\u201d Resources",
+      "url": "https://safeleetraining.com/training_portal/1738947335091x541048784755260740",
+      "file": "training-resources.jpg",
+      "width": 4771,
+      "height": 1885,
+      "sha256": "6ea94f2cd37ed00cbee39c7bd8d3804207a3cc43fa4bcb33f078689ee09036eb"
+    },
+    {
+      "name": "APoC Manager",
+      "url": "https://safeleetraining.com/apoc_manager",
+      "file": "08-apoc-manager.jpg",
+      "width": 4771,
+      "height": 1885,
+      "sha256": "1783d3dd8911410ea33e2ad3a61655c80d048dd9e05c29b49460be566904fdd4"
+    },
+    {
+      "name": "APoC Reviewer",
+      "url": "https://safeleetraining.com/apoc_reviewer",
+      "file": "09-apoc-reviewer.jpg",
+      "width": 4748,
+      "height": 2454,
+      "sha256": "1054217d0013bd72387db7eb76a8f82ac52fb025524d351d9622ef57b240ed80"
+    },
+    {
+      "name": "Privacy Policy",
+      "url": "https://safeleetraining.com/privacy_policy",
+      "file": "privacy_policy.jpg",
+      "width": 4748,
+      "height": 2440,
+      "sha256": "2d021ceac799165429db8ae4e6f1726c7c155883e6341cd149eff9e4d3bdd3fe"
+    },
+    {
+      "name": "Terms of Use",
+      "url": "https://safeleetraining.com/terms",
+      "file": "terms.jpg",
+      "width": 4748,
+      "height": 2391,
+      "sha256": "c9db0fc2938a2891859e00a7d74c40237a59971e901325a4327d31dca9cc5769"
+    },
+    {
+      "name": "Do Not Sell or Share My Personal Information",
+      "url": "https://safeleetraining.com/do_not_sell",
+      "file": "do_not_sell.jpg",
+      "width": 4771,
+      "height": 1885,
+      "sha256": "2bc965509782eb5cd5124547b6f35720fb43c9bbe44796780732c3125bff5ac0"
+    },
+    {
+      "name": "Events",
+      "url": "https://safeleetraining.com/assemble_events",
+      "file": "assemble_events.jpg",
+      "width": 4748,
+      "height": 1913,
+      "sha256": "4585d5b0f5a1f01599f21c358f86d389214c9119c3ca16531cf05e1e77dcdf5a"
+    },
+    {
+      "name": "Courses",
+      "url": "https://safeleetraining.com/assemble_courses",
+      "file": "assemble_courses.jpg",
+      "width": 4748,
+      "height": 9595,
+      "sha256": "efdbd70253817520b8e75a4b57be38efd5b5d2531a28f036cf758a3156b8af8f"
+    },
+    {
+      "name": "Resources",
+      "url": "https://safeleetraining.com/valor_resources",
+      "file": "valor_resources.jpg",
+      "width": 4748,
+      "height": 2754,
+      "sha256": "930d3dfc941615a1694929d21601d64a4c6dfa016508c1e54b1d7cda7fc01107"
+    },
+    {
+      "name": "APEx Settings",
+      "url": "https://safeleetraining.com/apex_settings",
+      "file": "apex_settings.jpg",
+      "width": 4771,
+      "height": 1885,
+      "sha256": "d17e8c6b02a454ed9d05a2a55325b3da27941cf99d7e9d5df6223d7f49fbccc4"
+    },
+    {
+      "name": "Announcements",
+      "url": "https://safeleetraining.com/announcements",
+      "file": "announcements.jpg",
+      "width": 4748,
+      "height": 3750,
+      "sha256": "ee31a9c5a2dabb0ae7df8c3dff7a417db9fa7508838f60615c47148aa5e5e847"
+    },
+    {
+      "name": "Protocol",
+      "url": "https://safeleetraining.com/protocol",
+      "file": "protocol.jpg",
+      "width": 4771,
+      "height": 1885,
+      "sha256": "47a9078aced879873c34bdef402888286540ccdb39b6cc2f5bc452f6cdfa6c00"
+    },
+    {
+      "name": "Assemble Settings",
+      "url": "https://safeleetraining.com/assemble_settings",
+      "file": "assemble_settings.jpg",
+      "width": 4771,
+      "height": 1885,
+      "sha256": "8145e196f8d0ea8edd35c1f2a3ce0a1146a6828ab05879825a735497401cceb9"
+    },
+    {
+      "name": "Compliance Settings",
+      "url": "https://safeleetraining.com/compliance_settings",
+      "file": "compliance_settings.jpg",
+      "width": 4771,
+      "height": 1885,
+      "sha256": "bdf261199e8e928d698a448479845bd074d1a97582728239e66e587a3ae6bca4"
+    },
+    {
+      "name": "apoc-manager \u00e2\u20ac\u201d Checklists",
+      "url": "https://safeleetraining.com/apoc_manager",
+      "file": "apoc-manager-checklists.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "43a05c2a5dcecce6a9767f5b5235a3bb2cec30d55d489d5c5e90f306ae33e653"
+    },
+    {
+      "name": "apoc-manager \u00e2\u20ac\u201d References",
+      "url": "https://safeleetraining.com/apoc_manager",
+      "file": "apoc-manager-references.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "542906469e048b7ce07fa2240ae889a48669d53cbcea7f3671380c0bf13df710"
+    },
+    {
+      "name": "apoc-manager \u00e2\u20ac\u201d Settings",
+      "url": "https://safeleetraining.com/apoc_manager",
+      "file": "apoc-manager-settings.jpg",
+      "sensitive": false,
+      "width": 4748,
+      "height": 6191,
+      "sha256": "d2179edfba0e68acc91cc41c87299bb466dfcdef977ef347a73e5b9f0ca2d959"
+    },
+    {
+      "name": "apoc-reviewer \u00e2\u20ac\u201d Review",
+      "url": "https://safeleetraining.com/apoc_reviewer",
+      "file": "apoc-reviewer-review.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "9c6a109099e0a6f91cd699a83ef6f20842c29cbcccabb538b7f7469e763bf30f"
+    },
+    {
+      "name": "apoc-reviewer \u00e2\u20ac\u201d Current Guidelines",
+      "url": "https://safeleetraining.com/apoc_reviewer",
+      "file": "apoc-reviewer-current-guidelines.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "c962ed4fb7f55bb9e11ff4b2ce70696f43cc29c60715c9345ead7245db76d41d"
+    },
+    {
+      "name": "apoc-reviewer \u00e2\u20ac\u201d Working Drafts",
+      "url": "https://safeleetraining.com/apoc_reviewer",
+      "file": "apoc-reviewer-working-drafts.jpg",
+      "sensitive": false,
+      "width": 4748,
+      "height": 2929,
+      "sha256": "26afecf2943a3a3ab549978aca5e327aa72e0fbe2bf0ec39dda67605a7ba717a"
+    },
+    {
+      "name": "apoc-reviewer \u00e2\u20ac\u201d Official References",
+      "url": "https://safeleetraining.com/apoc_reviewer",
+      "file": "apoc-reviewer-official-references.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "1d70fc174e88d6222deec2ca04138cf9d52dd6c5457376235ee14ec131c2762c"
+    },
+    {
+      "name": "apoc-reviewer \u00e2\u20ac\u201d Archive",
+      "url": "https://safeleetraining.com/apoc_reviewer",
+      "file": "apoc-reviewer-archive.jpg",
+      "sensitive": false,
+      "width": 4748,
+      "height": 7096,
+      "sha256": "d88b6307d2c23392b51a755a4bfbd947beb58dce0763218ec3dddaccfbbb3209"
+    },
+    {
+      "name": "courses \u00e2\u20ac\u201d Templates",
+      "url": "https://safeleetraining.com/assemble_courses",
+      "file": "courses-templates.jpg",
+      "sensitive": false,
+      "width": 4748,
+      "height": 2045,
+      "sha256": "0206242a14319f4e9c3417ff1104bce11ea3791b44adc5a8fbe4379417febdf4"
+    },
+    {
+      "name": "courses \u00e2\u20ac\u201d Resources",
+      "url": "https://safeleetraining.com/assemble_courses",
+      "file": "courses-resources.jpg",
+      "sensitive": false,
+      "width": 4748,
+      "height": 3901,
+      "sha256": "00af2e35f44a40f7e1207336d8118f1627550fa845cbee44db6224694811a0e9"
+    },
+    {
+      "name": "courses \u00e2\u20ac\u201d Requirements",
+      "url": "https://safeleetraining.com/assemble_courses",
+      "file": "courses-requirements.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "36f80d0606718dafc57019630649c9089e90fa69b31409fa2e416914ae6b6f0e"
+    },
+    {
+      "name": "resources \u00e2\u20ac\u201d Supplies",
+      "url": "https://safeleetraining.com/valor_resources",
+      "file": "resources-supplies.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "e03915b906ac9fcc576ba1310a114af73083bbdc2b3375c4d010189f56919331"
+    },
+    {
+      "name": "resources \u00e2\u20ac\u201d Equipment",
+      "url": "https://safeleetraining.com/valor_resources",
+      "file": "resources-equipment.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "3fddd1a23f14cef426a1de4cfd68c951bd292698cae48d5d194bbe92d2fac617"
+    },
+    {
+      "name": "resources \u00e2\u20ac\u201d Vehicles",
+      "url": "https://safeleetraining.com/valor_resources",
+      "file": "resources-vehicles.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "aaf748a9fde72248e5f0ae76b9d6cc63ccf1497e85a6bb4d4147181a79b01fa6"
+    },
+    {
+      "name": "resources \u00e2\u20ac\u201d Contacts",
+      "url": "https://safeleetraining.com/valor_resources",
+      "file": "resources-contacts.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "b982ecce3a2d07c7e01311452e8a29f600468cde09a7726c3a7a3560004b49c4"
+    },
+    {
+      "name": "event-settings \u00e2\u20ac\u201d Courses",
+      "url": "https://safeleetraining.com/assemble_settings",
+      "file": "event-settings-courses.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "c2858b4ac23f35fd5a81f8d11e66b21b2d31a3d6208abf30d14a673b6b60e9f5"
+    },
+    {
+      "name": "event-settings \u00e2\u20ac\u201d Workflows",
+      "url": "https://safeleetraining.com/assemble_settings",
+      "file": "event-settings-workflows.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "ad57bae6cd7712ba233ba28fe771bb2cca4e0f377067a88389e58b594d3f7312"
+    },
+    {
+      "name": "event-settings \u00e2\u20ac\u201d Forms",
+      "url": "https://safeleetraining.com/assemble_settings",
+      "file": "event-settings-forms.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "1d14e86379657965a07264c1a93af2f8ed1416a285152bf6febe13eefc3e0b22"
+    },
+    {
+      "name": "event-settings \u00e2\u20ac\u201d Surveys",
+      "url": "https://safeleetraining.com/assemble_settings",
+      "file": "event-settings-surveys.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "88a75b39922dab93a4c89c6da1d5df7ba63d4078a1cd9a8edac6973c6e44a4ae"
+    },
+    {
+      "name": "apex-settings \u00e2\u20ac\u201d Roles",
+      "url": "https://safeleetraining.com/apex_settings",
+      "file": "apex-settings-roles.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "1d12a6f820f5953af849e535bd05ce4959aeb68986ad9b2f2d2763df8bf8c432"
+    },
+    {
+      "name": "apex-settings \u00e2\u20ac\u201d Phases",
+      "url": "https://safeleetraining.com/apex_settings",
+      "file": "apex-settings-phases.jpg",
+      "sensitive": false,
+      "width": 4748,
+      "height": 7015,
+      "sha256": "f7f70484bc19c12d6d111c07838c463bcfab6275117c04c3fe506a3ec2635249"
+    },
+    {
+      "name": "apex-settings \u00e2\u20ac\u201d Evaluations",
+      "url": "https://safeleetraining.com/apex_settings",
+      "file": "apex-settings-evaluations.jpg",
+      "sensitive": false,
+      "width": 4748,
+      "height": 2200,
+      "sha256": "5862f1ade0c318c2d419bd1b4d4050ee2da23a792796703aaf3b75c6af96e9ae"
+    },
+    {
+      "name": "apex-settings \u00e2\u20ac\u201d Resources",
+      "url": "https://safeleetraining.com/apex_settings",
+      "file": "apex-settings-resources.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "5c73edb6f8632e54bd40f19447448ba76686c77e5eb9f0a6ebd41cb48a760c4e"
+    },
+    {
+      "name": "apex-settings \u00e2\u20ac\u201d Workflows",
+      "url": "https://safeleetraining.com/apex_settings",
+      "file": "apex-settings-workflows.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "4a81d4374927a3bb9093a683dc2c5c988975e04f22ee8bda0cb3574ed803923b"
+    },
+    {
+      "name": "apex-settings \u00e2\u20ac\u201d Notifications",
+      "url": "https://safeleetraining.com/apex_settings",
+      "file": "apex-settings-notifications.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "8187966ffed7043957832fa6f0d622c672df9dc72e152538a6b5d302642cff23"
+    }
+  ],
+  "heldLocally": 37
+}
