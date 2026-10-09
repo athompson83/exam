@@ -1,12 +1,11 @@
 {
-  "capturedAt": "2026-10-09T16:49:33.284Z",
+  "capturedAt": "2026-10-09T16:55:51.428Z",
   "source": "https://safeleetraining.com/page_directory",
   "gaps": [
-    "Compliance Settings Logs: browser renderer stalled during capture.",
-    "Organization sub-sections: renderer timed out.",
-    "PDF Filler: did not open a distinct page.",
-    "Record-specific details and nested dialogs are not exhaustively captured.",
-    "Remaining instructor, Training Center, coordinator, Protocol, and Quality subsections need a follow-up capture after browser recovery."
+    "Compliance Settings \u00e2\u20ac\u201d Logs: repeated browser timeouts prevented capture.",
+    "PDF Filler: control did not open a distinct page.",
+    "Record-specific details, pagination, nested dialogs, and workflow steps are not exhaustively captured.",
+    "Some data-heavy pages may display loading indicators in the captured state."
   ],
   "captures": [
     {
@@ -385,7 +384,25 @@
       "width": 4771,
       "height": 1885,
       "sha256": "8187966ffed7043957832fa6f0d622c672df9dc72e152538a6b5d302642cff23"
+    },
+    {
+      "name": "protocol \u00e2\u20ac\u201d Draft",
+      "url": "https://safeleetraining.com/protocol",
+      "file": "protocol-draft.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "d5d51b9880a0e0e66bba11895856b5ad470c858c98ca2c65d28e2f2f73d57f20"
+    },
+    {
+      "name": "protocol \u00e2\u20ac\u201d Review",
+      "url": "https://safeleetraining.com/protocol",
+      "file": "protocol-review.jpg",
+      "sensitive": false,
+      "width": 4771,
+      "height": 1885,
+      "sha256": "daf1dfb7cdad67259cc1084ad269697daea4380227191969649e1e3c3b7d9b74"
     }
   ],
-  "heldLocally": 37
+  "heldLocally": 57
 }

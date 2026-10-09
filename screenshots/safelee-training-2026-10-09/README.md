@@ -1,18 +1,17 @@
 # SafeLee Training screenshots
 
-Captured on October 9, 2026 from the authenticated Chrome session. 44 JPEG screenshots at the browser's existing dimensions.
+Captured on October 9, 2026 from the authenticated Chrome session. 46 JPEG screenshots at the browser's existing dimensions.
 
 Coverage includes all ten Page Directory portal landing pages, discovered sidebar routes, and many primary section tabs. This is a navigation capture, not an exhaustive capture of every record, dialog, or workflow.
 
-37 additional captures remain local pending approval to publish personnel, training, credentialing, evaluation, or account records in this public repository.
+57 additional captures remain local pending approval to publish personnel, training, credentialing, evaluation, or account records in this public repository.
 
 ## Capture gaps
 
-- Compliance Settings Logs: browser renderer stalled during capture.
-- Organization sub-sections: renderer timed out.
-- PDF Filler: did not open a distinct page.
-- Record-specific details and nested dialogs are not exhaustively captured.
-- Remaining instructor, Training Center, coordinator, Protocol, and Quality subsections need a follow-up capture after browser recovery.
+- Compliance Settings â€” Logs: repeated browser timeouts prevented capture.
+- PDF Filler: control did not open a distinct page.
+- Record-specific details, pagination, nested dialogs, and workflow steps are not exhaustively captured.
+- Some data-heavy pages may display loading indicators in the captured state.
 
 ## Index
 
@@ -62,6 +61,8 @@ Coverage includes all ten Page Directory portal landing pages, discovered sideba
 | apex-settings â€” Resources | [apex-settings-resources.jpg](apex-settings-resources.jpg) | https://safeleetraining.com/apex_settings |
 | apex-settings â€” Workflows | [apex-settings-workflows.jpg](apex-settings-workflows.jpg) | https://safeleetraining.com/apex_settings |
 | apex-settings â€” Notifications | [apex-settings-notifications.jpg](apex-settings-notifications.jpg) | https://safeleetraining.com/apex_settings |
+| protocol â€” Draft | [protocol-draft.jpg](protocol-draft.jpg) | https://safeleetraining.com/protocol |
+| protocol â€” Review | [protocol-review.jpg](protocol-review.jpg) | https://safeleetraining.com/protocol |
 
 ## Gallery
 
@@ -240,3 +241,11 @@ Coverage includes all ten Page Directory portal landing pages, discovered sideba
 ### apex-settings â€” Notifications
 
 ![apex-settings â€” Notifications](apex-settings-notifications.jpg)
+
+### protocol â€” Draft
+
+![protocol â€” Draft](protocol-draft.jpg)
+
+### protocol â€” Review
+
+![protocol â€” Review](protocol-review.jpg)
