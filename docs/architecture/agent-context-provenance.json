@@ -1,0 +1,26 @@
+{
+  "sourceCommit": "00759f3632fc511719f1ff13f67d36a3f186094e",
+  "understandAnythingRevision": "6df3065f1d8ddc2ce3615314d1d493f36d6b1c80",
+  "scope": {
+    "sourceFiles": [
+      "README.md",
+      "ExamIntelligence (zero-byte placeholder)"
+    ],
+    "implementationFiles": 0,
+    "excluded": [
+      "generated source-less architecture graph and fingerprint baseline"
+    ]
+  },
+  "generatedArtifacts": [
+    "docs/architecture/agent-context.md",
+    "docs/architecture/agent-context-provenance.json"
+  ],
+  "graphGenerated": false,
+  "graphValidation": "NOT_APPLICABLE_SOURCELESS",
+  "coverageStatus": "SOURCE_NOT_PRESENT",
+  "reason": "The governed source snapshot contains a README and a zero-byte ExamIntelligence placeholder, with no implementation code.",
+  "knownGaps": [
+    "No implementation source is available to map.",
+    "No runtime or deployment behavior is inferred."
+  ]
+}
